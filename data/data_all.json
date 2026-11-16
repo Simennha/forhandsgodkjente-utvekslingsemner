@@ -22577,6 +22577,48 @@
  },
  {
   "ntnu_codes": [
+   "TIØ4180"
+  ],
+  "fagkode_host": "MGT423 og MGT414",
+  "fagnavn_host": "Innovation Management og Technology & Innovation Strategy",
+  "studiepoeng": "4 + 3",
+  "ntnu_emnekode": "TIØ4180",
+  "ntnu_emnenavn": "Innovasjonsledelse og strategi",
+  "emnetype": "",
+  "godkjent": "Ja",
+  "behandlingsdato": "2026 jan",
+  "behandlet_av": "Alf Steinar Sætre",
+  "kommentar": "",
+  "rejected": false,
+  "university": "École Polytechnique Fédérale de Lausanne (EPFL)",
+  "country": "Sveits",
+  "page_id": "110002713",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110002713",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [
+   "TDT4172"
+  ],
+  "fagkode_host": "MGT 424 og MICRO 401",
+  "fagnavn_host": "Machine larning programming og Machine learning methods in econometrics",
+  "studiepoeng": "2 + 4",
+  "ntnu_emnekode": "TDT4172",
+  "ntnu_emnenavn": "Intro til maskinlæring",
+  "emnetype": "",
+  "godkjent": "JA",
+  "behandlingsdato": "2025 des",
+  "behandlet_av": "Zhirong Yang",
+  "kommentar": "",
+  "rejected": false,
+  "university": "École Polytechnique Fédérale de Lausanne (EPFL)",
+  "country": "Sveits",
+  "page_id": "110002713",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110002713",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [
    "TIØ4118"
   ],
   "fagkode_host": "363-0503-00L + 363-0565-00L",
@@ -34456,6 +34498,27 @@
   "godkjent": "JA",
   "behandlingsdato": "Sep 2026",
   "behandlet_av": "Zhirong Yang",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Chung - Ang university",
+  "country": "Sør Korea",
+  "page_id": "239501663",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=239501663",
+  "continent": "Asia"
+ },
+ {
+  "ntnu_codes": [
+   "TMA4130"
+  ],
+  "fagkode_host": "",
+  "fagnavn_host": "Partial Differential Equations + Numerical Analysis",
+  "studiepoeng": "",
+  "ntnu_emnekode": "TMA4130 Matematikk 4N",
+  "ntnu_emnenavn": "",
+  "emnetype": "",
+  "godkjent": "JA",
+  "behandlingsdato": "Aug 2026",
+  "behandlet_av": "Drew Kenneth Kvåle",
   "kommentar": "",
   "rejected": false,
   "university": "Chung - Ang university",
