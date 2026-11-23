@@ -218,10 +218,6 @@
       "page_id": "110002722",
       "universities": [
         {
-          "name": "EHU -BILBAO",
-          "page_id": "110823265"
-        },
-        {
           "name": "IE University -Madrid - (Instituto de Empresa )",
           "page_id": "238093863"
         },
@@ -260,6 +256,10 @@
         {
           "name": "Universitat Politècnica de València",
           "page_id": "110002732"
+        },
+        {
+          "name": "University of the Basque Country - EHU -BILBAO",
+          "page_id": "110823265"
         }
       ]
     },

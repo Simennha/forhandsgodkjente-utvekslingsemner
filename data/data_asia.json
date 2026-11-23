@@ -1749,6 +1749,27 @@
  },
  {
   "ntnu_codes": [
+   "TIØ4126"
+  ],
+  "fagkode_host": "IE6101",
+  "fagnavn_host": "Advanced Operations Research",
+  "studiepoeng": "6 stp",
+  "ntnu_emnekode": "TIØ4126 Optimering og beslutningsstøtte for teknisk-økonomisk planlegging",
+  "ntnu_emnenavn": "",
+  "emnetype": "",
+  "godkjent": "JA",
+  "behandlingsdato": "Mars 2026",
+  "behandlet_av": "Kjetil Fagerholt",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Shanghai Jiao Tong University",
+  "country": "Kina",
+  "page_id": "135464431",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=135464431",
+  "continent": "Asia"
+ },
+ {
+  "ntnu_codes": [
    "TIØ4162"
   ],
   "fagkode_host": "ENG4001",
