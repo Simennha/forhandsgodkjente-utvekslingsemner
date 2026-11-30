@@ -1376,5 +1376,26 @@
   "page_id": "101093758",
   "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=101093758",
   "continent": "Afrika"
+ },
+ {
+  "ntnu_codes": [
+   "TIØ4317"
+  ],
+  "fagkode_host": "ECO4016F",
+  "fagnavn_host": "Econometrics",
+  "studiepoeng": "",
+  "ntnu_emnekode": "TIØ4317",
+  "ntnu_emnenavn": "Empiriske og kvantitative metoder i finans",
+  "emnetype": "IØT",
+  "godkjent": "JA",
+  "behandlingsdato": "Okt 2026",
+  "behandlet_av": "Morten Risstad",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Sør-Afrika - University of Cape Town",
+  "country": "Afrika",
+  "page_id": "101093758",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=101093758",
+  "continent": "Afrika"
  }
 ]

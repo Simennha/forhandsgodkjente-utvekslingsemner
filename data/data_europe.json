@@ -13884,6 +13884,27 @@
   "continent": "Europa"
  },
  {
+  "ntnu_codes": [
+   "TIØ4306"
+  ],
+  "fagkode_host": "TPM0637SET + TPM024A",
+  "fagnavn_host": "Economic Policy for Sustainable Energy + Methods for Risk Analysis and Management",
+  "studiepoeng": "4 + 5",
+  "ntnu_emnekode": "TIØ4306",
+  "ntnu_emnenavn": "Strategier for industriell bærekraft",
+  "emnetype": "IØT",
+  "godkjent": "JA",
+  "behandlingsdato": "Okt 2026",
+  "behandlet_av": "Paritosh Deshpande",
+  "kommentar": "Begge emner må tas",
+  "rejected": false,
+  "university": "TU Delft",
+  "country": "Nederland/Belgia",
+  "page_id": "110002807",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110002807",
+  "continent": "Europa"
+ },
+ {
   "ntnu_codes": [],
   "fagkode_host": "0ZM05",
   "fagnavn_host": "Innovation in networks and alliance management",
