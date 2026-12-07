@@ -3466,6 +3466,27 @@
   "continent": "Europa"
  },
  {
+  "ntnu_codes": [
+   "TIØ4162"
+  ],
+  "fagkode_host": "PM303E_B + CR302E_B_0101_24",
+  "fagnavn_host": "Lean Project Management + Mindful Decision-Making",
+  "studiepoeng": "4+4",
+  "ntnu_emnekode": "TIØ4162",
+  "ntnu_emnenavn": "Organisasjon og teknologi 2",
+  "emnetype": "IØT",
+  "godkjent": "JA",
+  "behandlingsdato": "Okt 2026",
+  "behandlet_av": "Jonas A Ingvaldsen",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Rennes School of Bus.",
+  "country": "Frankrike",
+  "page_id": "525533300",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=525533300",
+  "continent": "Europa"
+ },
+ {
   "ntnu_codes": [],
   "fagkode_host": "R3.10 – Ledelse av informasjonssystemer og R4.09 – Avansert ledelse av informasjonssystemer",
   "fagnavn_host": "",
@@ -11282,6 +11303,25 @@
   "continent": "Europa"
  },
  {
+  "ntnu_codes": [],
+  "fagkode_host": "SC01123268 Information Retrieval https://unipd.coursecatalogue.cineca.it/corsi/2025/4320/insegnamenti/2025/52884_469898_19953/2025/52884?coorte=2025",
+  "fagnavn_host": "",
+  "studiepoeng": "",
+  "ntnu_emnekode": "Teknisk masteremne Data",
+  "ntnu_emnenavn": "",
+  "emnetype": "",
+  "godkjent": "JA",
+  "behandlingsdato": "Des 2026",
+  "behandlet_av": "IØT ADM",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Universita Degli Studi de Padova",
+  "country": "Italia",
+  "page_id": "110825090",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110825090",
+  "continent": "Europa"
+ },
+ {
   "ntnu_codes": [
    "TIØ4118"
   ],
@@ -12240,6 +12280,48 @@
   "godkjent": "JA",
   "behandlingsdato": "Sep 2026",
   "behandlet_av": "Anne Neumann",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Universita degli studi Firenze",
+  "country": "Italia",
+  "page_id": "143884860",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=143884860",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [
+   "TET4190"
+  ],
+  "fagkode_host": "B034269",
+  "fagnavn_host": "Power Electronics for Sustainable Applications https://unifi.coursecatalogue.cineca.it/corsi/2025/4283/insegnamenti/2026/52956_B336-25-25_141353_773228/2025/52956?coorte=2025",
+  "studiepoeng": "9",
+  "ntnu_emnekode": "TET4190 Kraftelektronikk",
+  "ntnu_emnenavn": "",
+  "emnetype": "",
+  "godkjent": "JA",
+  "behandlingsdato": "2026-11-09",
+  "behandlet_av": "Ida Fagerli",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Universita degli studi Firenze",
+  "country": "Italia",
+  "page_id": "143884860",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=143884860",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [
+   "TET4105"
+  ],
+  "fagkode_host": "B028340",
+  "fagnavn_host": "Electrical Systems for Energy https://unifi.coursecatalogue.cineca.it/corsi/2026/4283/insegnamenti/2026/67036_B336-26-26_76917_842582/2026/67036?coorte=2026",
+  "studiepoeng": "6",
+  "ntnu_emnekode": "TET4105 Elektriske kraftsystemer 1",
+  "ntnu_emnenavn": "",
+  "emnetype": "",
+  "godkjent": "JA",
+  "behandlingsdato": "2026-11-06",
+  "behandlet_av": "Steve Vôller",
   "kommentar": "",
   "rejected": false,
   "university": "Universita degli studi Firenze",
