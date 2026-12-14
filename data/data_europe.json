@@ -148,6 +148,67 @@
  },
  {
   "ntnu_codes": [
+   "TIØ4102"
+  ],
+  "fagkode_host": "BA-BINTO1060U",
+  "fagnavn_host": "Indføring i organisationers opbygning og funktion",
+  "studiepoeng": "15",
+  "ntnu_emnekode": "TIØ4102",
+  "ntnu_emnenavn": "Organisasjon og teknologi 1",
+  "emnetype": "IØT",
+  "godkjent": "JA",
+  "behandlingsdato": "2026-01-19",
+  "behandlet_av": "Hanne Finnestrand",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Copenhagen Business School",
+  "country": "Danmark",
+  "page_id": "110002798",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110002798",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [
+   "TDT4259"
+  ],
+  "fagkode_host": "BA-BINTV1051U",
+  "fagnavn_host": "Big Data Analytics for Managers",
+  "studiepoeng": "7,5",
+  "ntnu_emnekode": "TDT4259",
+  "ntnu_emnenavn": "Anvendt data science",
+  "emnetype": "IDI",
+  "godkjent": "JA",
+  "behandlingsdato": "2026-08-25",
+  "behandlet_av": "Nisha Dalal",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Copenhagen Business School",
+  "country": "Danmark",
+  "page_id": "110002798",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110002798",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [],
+  "fagkode_host": "62074 + 42587",
+  "fagnavn_host": "Project Management + Introduction to Operations and Supply Chain Management",
+  "studiepoeng": "",
+  "ntnu_emnekode": "",
+  "ntnu_emnenavn": "",
+  "emnetype": "",
+  "godkjent": "",
+  "behandlingsdato": "",
+  "behandlet_av": "",
+  "kommentar": "",
+  "rejected": false,
+  "university": "Copenhagen Business School",
+  "country": "Danmark",
+  "page_id": "110002798",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110002798",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [
    "TIØ4117"
   ],
   "fagkode_host": "42005",
@@ -1626,6 +1687,27 @@
  },
  {
   "ntnu_codes": [
+   "TIØ4118"
+  ],
+  "fagkode_host": "",
+  "fagnavn_host": "Microeconomics I + Microeconomics III",
+  "studiepoeng": "7,5 + 7,5",
+  "ntnu_emnekode": "TIØ4118",
+  "ntnu_emnenavn": "Ind. øk. analyse",
+  "emnetype": "IØT",
+  "godkjent": "JA",
+  "behandlingsdato": "2026-12-11",
+  "behandlet_av": "Anne Neumann",
+  "kommentar": "Begge emner må tas",
+  "rejected": false,
+  "university": "København Universitet",
+  "country": "Danmark",
+  "page_id": "110002795",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110002795",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [
    "TIØ4265"
   ],
   "fagkode_host": "AØKA08101U",
@@ -1714,8 +1796,8 @@
   "fagnavn_host": "Projektledelse i organisationer",
   "studiepoeng": "7,5",
   "ntnu_emnekode": "TPK4115",
-  "ntnu_emnenavn": "Prosjketstyring",
-  "emnetype": "PuP",
+  "ntnu_emnenavn": "Prosjektstyring",
+  "emnetype": "MTP",
   "godkjent": "JA",
   "behandlingsdato": "2017-09-05",
   "behandlet_av": "Bassam Hussein",
@@ -1757,10 +1839,31 @@
   "studiepoeng": "7,5",
   "ntnu_emnekode": "TTM4135",
   "ntnu_emnenavn": "Dimensjonering basert på elementmetode",
-  "emnetype": "PuP",
+  "emnetype": "MTP",
   "godkjent": "JA",
   "behandlingsdato": "2017-09-05",
   "behandlet_av": "Filippo Berto",
+  "kommentar": "",
+  "rejected": false,
+  "university": "København Universitet",
+  "country": "Danmark",
+  "page_id": "110002795",
+  "url": "https://www.ntnu.no/wiki/pages/viewpage.action?pageId=110002795",
+  "continent": "Europa"
+ },
+ {
+  "ntnu_codes": [
+   "TDT4172"
+  ],
+  "fagkode_host": "NDAK22000U",
+  "fagnavn_host": "Machine Learning A https://kurser.ku.dk/archive/2025-2026/course/NDAK22000U",
+  "studiepoeng": "7,5",
+  "ntnu_emnekode": "TDT4172",
+  "ntnu_emnenavn": "Intro maskinlæring",
+  "emnetype": "IDI",
+  "godkjent": "JA",
+  "behandlingsdato": "2026-12-08",
+  "behandlet_av": "Inga Strümke",
   "kommentar": "",
   "rejected": false,
   "university": "København Universitet",
